@@ -1,0 +1,23 @@
+BLOCKCHAIN CONTRACT : npx hardhat node 
+FRONTEND : npm install , npm start
+BACKEND : python blockchain_service.py (Main app with auth + actions)
+
+DEPENDENCIES:
+Frontend: npm install lucide-react @radix-ui/react-dialog
+Backend: pip install flask flask-cors web3 pyjwt python-dotenv
+
+DATABASE SETUP:
+python seed_data.py (Initialize database with sample data)
+
+API ENDPOINTS:
+- /api/actions/log (POST) - Log any action (call, view, etc)
+- /api/actions/whatsapp (POST) - Send WhatsApp to patient
+- /api/actions/escalate (POST) - Escalate case to hospital
+- /api/alerts (GET) - Get all active alerts
+- /api/patients (GET) - Get all patients
+- /api/knowledge (GET) - Get knowledge base articles
+
+FEATURES:
+- Call Patient: Shows popup "Calling patient_name..." then initiates call
+- WhatsApp: Opens modal with patient info, precautions, medication, editable message
+- Escalate: Modal to select hospital, urgency, and reason
